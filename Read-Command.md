@@ -18,10 +18,10 @@ Prints out the contents of [http://htwins.net/edit/itc](http://htwins.net/edit/i
 
 ***
 ```python
-fruit = nettaB.Read("bananas")
+touched = nettaB.Read("spaghet")
 ```
 
-Sets the variable `fruit` to the contents of [http://htwins.net/edit/bananas](http://htwins.net/edit/bananas).
+Sets the variable `touched` to the contents of [http://htwins.net/edit/spaghet](http://htwins.net/edit/spaghet).
 
 ***
 
