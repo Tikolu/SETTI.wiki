@@ -27,4 +27,5 @@ In Command Prompt, enter `pip install requests` and press enter. It should downl
 Download the Netta-B [Zip File](https://github.com/Tikolu/nettaB/archive/master.zip) and extract it. You will find the `nettaB.py` file inside. **Copy** that file to the same folder where your bot is located.
 
 
-Next, Netta-B Overview.
+Netta-B should now be installed!
+Now, you can choose to learn more about its [commands](Commands-Index) or check out the [example projects](Example-Projects).
