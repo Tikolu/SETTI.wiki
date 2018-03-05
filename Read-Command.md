@@ -11,6 +11,8 @@ The read command will return the contents of the page `page`.
 `print(nettaB.Read("itc"))` - prints out the contents of [http://htwins.net/edit/itc](http://htwins.net/edit/itc) to the console.
 
 `file = open(“file.txt”,”w”)`
+
 `file.write(nettaB.Read("bean")`
+
 `file.close()` - saves the contents of [http://htwins.net/edit/bean](http://htwins.net/edit/bean) to the file `file.txt`.
 
