@@ -7,3 +7,5 @@
 * [Save](Save-Command)
 * [GetIP](GetIP-Command)
 * [Copy](Copy-Command)
+
+[Sample Bots](Sample-Bots)
