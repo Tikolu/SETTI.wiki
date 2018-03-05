@@ -8,4 +8,4 @@
 * [GetIP](GetIP-Command)
 * [Copy](Copy-Command)
 
-[Sample Bots](Sample-Bots)
+[Sample Bots](Example-Projects)
