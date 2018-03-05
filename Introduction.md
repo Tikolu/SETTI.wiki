@@ -1,4 +1,3 @@
-# Introduction
 ## What is Netta-B?
 Netta-B _[netæ b]_ stands for <b>N</b>ot Evil <b>E</b>dit <b>t</b>he <b>T</b>ext <b>A</b>utomatically-functioning <b>B</b>ot. It really isn't a bot, it is an extremely simple library for Python that simplifies the process of communicating with Edit the Text. Simply put, it's something that makes creating bots easier.
 ## What is Edit the Text?
