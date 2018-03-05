@@ -12,9 +12,9 @@ The read command will return the contents of the page `page`.
 
 ***
 
-`file = open(“file.txt”,”w”)`
+`file = open("file.txt","w")`
 
-`file.write(nettaB.Read("bean")`
+`file.write(nettaB.Read("bean"))`
 
 `file.close()` - saves the contents of [http://htwins.net/edit/bean](http://htwins.net/edit/bean) to the file `file.txt`.
 
