@@ -5,4 +5,4 @@ Edit the Text is a site created Cary and Michael Huang. On it, there is a text b
 ## What can this be used for?
 Netta-B can be used to create bots that automate processes like backing up or cleaning up pages. 
 ## Where do I start?
-When you're ready, proceed to `Setting Up`.
+When you're ready, proceed to [Getting&nbsp;Started](Getting-Started).
