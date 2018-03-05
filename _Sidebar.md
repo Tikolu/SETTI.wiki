@@ -1,3 +1,9 @@
 [Introduction](Home)
 
-[Getting&nbsp;Started](Getting-Started)
+[Getting Started](Getting-Started)
+
+[Commands](Commands-Index)
+* [Read](Read-Command)
+* [Save](Save-Command)
+* [GetIP](GetIP-Command)
+* [Copy](Copy-Command)
