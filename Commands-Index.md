@@ -1,5 +1,11 @@
 Netta-B has four commands, but more will soon be added.
 
+# Using Netta-B's Commands
+To use Netta-B's commands in your Python program, you need to do two things:
+* Make sure `nettaB.py` is in the same directory as your program
+* At the top of your program type in `import nettaB`. This will import all of Netta-B's commands into your program.
+
+# List of Commands
 Click on Commands below to learn more about them.
 
 ## [Read](Read-Command) Command
