@@ -11,6 +11,7 @@ nettaB.Save(page, content, showOutput)
 
 `showOutput` - not required, True by default. if True, will print out `text` to the console
 
+The `Save` command will save the text `text` to the page `page` and print out `text` to the console if `showOutput` is True.
 ## Examples
 ```python
 nettaB.Save("wasp", "According to all known laws of aviation...")
