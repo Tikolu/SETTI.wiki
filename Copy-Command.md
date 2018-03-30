@@ -9,7 +9,7 @@ nettaB.Copy(page, to, printOutput)
 
 `to` - where you want the the text to be copied to, if not specified, will target the main page
 
-`printOutput` - not required, True by default. if True, will print out `text` to the console
+`printOutput` - not required, True by default. if True, will print out a confirmation message
 
 The `Copy` command will take the contents of the page `page` and past them into the page `to`, deleting anything that was there before. It will print out `Copied page to to.` to the console if `showOutput` is True.
 ## Examples
