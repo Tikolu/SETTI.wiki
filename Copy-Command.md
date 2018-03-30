@@ -23,7 +23,7 @@ Copies the contents of the page [http://htwins.net/edit/marisa](http://htwins.ne
 ```python
 promptA = "What page would you like to copy?"
 promptB = "Where would you like to paste it?"
-promptC = " has been copied to "
+promptC = "Copied Successfully"
 
 nettaB.Copy(input(promptA), input(promptB), False)
 print(promptC)
