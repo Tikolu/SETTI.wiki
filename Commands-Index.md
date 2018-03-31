@@ -1,4 +1,4 @@
-Netta-B has four commands, but more will soon be added.
+So far, Netta-B has six commands, but more will soon be added.
 
 # Using Netta-B's Commands
 To use Netta-B's commands in your Python program, you need to do two things:
