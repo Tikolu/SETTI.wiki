@@ -34,7 +34,7 @@ Multiplies the first and second lines of [http://htwins.net/edit/numbers](http:/
 
 ```python
 while True:
-     if nettaB.ReadLine("precious",7)) = "Do not edit this line!":
+     if nettaB.ReadLine("precious",-1)) = "Do not edit this line!":
           print("The line has been editted!")
 ```
-Checks if the sixth line of [http://htwins.net/edit/precious](http://htwins.net/edit/precious) is editted and alerts the user.
+Continuously checks if the last line of [http://htwins.net/edit/precious](http://htwins.net/edit/precious) is editted and alerts the user. However, it won't alert if any other line is changed.
