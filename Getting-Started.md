@@ -12,8 +12,8 @@ However, if you're to lazy to learn a new programming language, you can try out 
 # Installation
 To work, SETTI requires two things:
 * Python, the programming language it is made in.
-* Requests, a library for Python that enables Netta-B to connect to the internet.
-* The actual SETTI library, how do you expect Netta-B to work without SETTI?
+* Requests, a library for Python that enables SETTI to connect to the internet.
+* BeautifulSoup, a library for Python that enables SETTI to easily parse the HTML it receives.
 
 ## Installing Python
 Download Python 3.6 or newer from [here](https://www.python.org/downloads/).
@@ -22,6 +22,10 @@ Once it's downloaded, run the installer and select `Add PYTHON to PATH` after it
 ## Installing Requests
 Open Command Prompt by Pressing `Windows + R` on your keyboard, typing in `cmd` and pressing enter.
 In Command Prompt, enter `pip install requests` and press enter. It should download and install. Report any problems in the [issues](https://github.com/Tikolu/SETTI/issues) section.
+
+## Installing BeautifulSoup
+Open Command Prompt by Pressing `Windows + R` on your keyboard, typing in `cmd` and pressing enter.
+In Command Prompt, enter `pip install beautifulsoup4` and press enter. It should download and install. Report any problems in the [issues](https://github.com/Tikolu/SETTI/issues) section.
 
 ## Downloading Netta-B
 Download the SETTI [Zip File](https://github.com/Tikolu/SETTI/archive/master.zip) and extract it. You will find the `setti.py` file inside. **Copy** that file to the same folder where your bot is located.
