@@ -21,7 +21,7 @@ Once it's downloaded, run the installer and select `Add PYTHON to PATH` after it
 
 ## Installing Requests
 Open Command Prompt by Pressing `Windows + R` on your keyboard, typing in `cmd` and pressing enter.
-In Command Prompt, enter `pip install requests` and press enter. It should download and install. Report any problems in the [issues](https://github.com/Tikolu/nettaB/issues) section.
+In Command Prompt, enter `pip install requests` and press enter. It should download and install. Report any problems in the [issues](https://github.com/Tikolu/SETTI/issues) section.
 
 ## Downloading Netta-B
 Download the SETTI [Zip File](https://github.com/Tikolu/SETTI/archive/master.zip) and extract it. You will find the `setti.py` file inside. **Copy** that file to the same folder where your bot is located.
