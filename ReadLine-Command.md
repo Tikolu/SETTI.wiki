@@ -2,7 +2,7 @@ The `ReadLine` command can be used to get one line of a page.
 
 ## Usage
 ```python
-nettaB.ReadLine(page, line)
+setti.ReadLine(page, line)
 ```
 
 `page` - the page from which you want the line to be taken, if not specified, will target the main page
@@ -15,15 +15,15 @@ Entering `-1` as the `line` will get the last line of the page.
 
 ## Examples
 ```python
-print(nettaB.ReadLine("usavictor",7))
+print(setti.ReadLine("usavictor",7))
 ```
 
 Prints out the eight line of the page [http://htwins.net/edit/usavictor](http://htwins.net/edit/usavictor) to the console.
 
 ***
 ```python
-num1 = nettaB.ReadLine("numbers",0)
-num2 = nettaB.ReadLine("numbers",1)
+num1 = setti.ReadLine("numbers",0)
+num2 = setti.ReadLine("numbers",1)
 output = int(num1) * int(num2)
 print(output)
 ```
@@ -34,7 +34,7 @@ Multiplies the first and second lines of [http://htwins.net/edit/numbers](http:/
 
 ```python
 while True:
-     if nettaB.ReadLine("precious",-1)) = "Do not edit this line!":
+     if setti.ReadLine("precious",-1)) = "Do not edit this line!":
           print("The line has been editted!")
 ```
 Continuously checks if the last line of [http://htwins.net/edit/precious](http://htwins.net/edit/precious) is editted and alerts the user. However, it won't alert if any other line is changed.
