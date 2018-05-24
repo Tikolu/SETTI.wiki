@@ -2,7 +2,7 @@ The `GetIP` command can be used to see what IP Address last edited a page.
 
 ## Usage
 ```python
-nettaB.GetIP(page)
+setti.GetIP(page)
 ```
 
 `page` - the page you want to get the IP from
@@ -10,7 +10,7 @@ nettaB.GetIP(page)
 The `GetIP` command will return the IP Address of the last editor of a page. If nobody ever edited the page, it will return `no one`.
 ## Examples
 ```python
-print(nettaB.GetIP("rospa"))
+print(setti.GetIP("rospa"))
 ```
 
 Prints the IP Address of the last person who edited [http://htwins.net/edit/rospa](http://htwins.net/edit/rospa) to the console.
@@ -18,10 +18,10 @@ Prints the IP Address of the last person who edited [http://htwins.net/edit/rosp
 ***
 
 ```python
-memory = nettaB.GetIP("scissors")
-while memory == nettaB.GetIP("scissors"):
+memory = setti.GetIP("scissors")
+while memory == setti.GetIP("scissors"):
      print("No Change...")
-print("Editted by " + nettaB.GetIP("scissors"))
+print("Editted by " + setti.GetIP("scissors"))
 ```
 
 Checks if a page has been edited by someone else.
@@ -31,7 +31,7 @@ Checks if a page has been edited by someone else.
 userIP = input("What is your IP address?")
 while True:
      pageToGet = input("What page would you like to access?")
-     pageIP = nettaB.GetIP(pageToGet)
+     pageIP = setti.GetIP(pageToGet)
      if pageIP == userIP:
           print(pageToGet + " was last edited by you.")
      elif pageIP == "no one":
