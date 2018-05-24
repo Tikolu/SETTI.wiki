@@ -29,7 +29,7 @@ setti.Copy(input(promptA), input(promptB), False)
 print(promptC)
 ```
 
-Asks the user for the page to copy and where to paste it, but tells Netta-B not to printOutput as the program has a custom confirmation message.
+Asks the user for the page to copy and where to paste it, but tells SETTI not to printOutput as the program has a custom confirmation message.
 ***
 ```python
 backupList = ["apple","pineapple","orange","mango"]
