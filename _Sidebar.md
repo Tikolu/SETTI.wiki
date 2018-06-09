@@ -9,6 +9,7 @@
 * [Copy](Copy-Command)
 * [ReadLine](ReadLine-Command)
 * [Append](Append-Command)
+* [Export](Export-Command)
 
 
 [Sample Bots](Example-Projects)
