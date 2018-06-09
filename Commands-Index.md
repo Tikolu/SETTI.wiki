@@ -1,4 +1,4 @@
-So far, SETTI has six commands, but more will soon be added.
+So far, SETTI has seven commands, but more will soon be added.
 
 # Using SETTI's Commands
 To use SETTI's commands in your Python program, you need to do two things:
@@ -25,3 +25,6 @@ To get only a specific line of a page.
 
 ## [Append](Append-Command) Command
 To add text to the end of a page.
+
+## [Export](Export-Command) Command
+To export the contents of a page into a file.
