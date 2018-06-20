@@ -1,1 +1,1 @@
-Made by Tikolu
+SETTI was developed by Tikolu and Chatrumor
