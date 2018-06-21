@@ -1,4 +1,4 @@
-The `Save` command can be used to submit text to a page.
+The `Save` function can be used to submit text to a page.
 
 ## Usage
 ```python
