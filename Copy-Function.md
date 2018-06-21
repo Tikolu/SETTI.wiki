@@ -1,4 +1,4 @@
-The `Copy` command can be used to copy the contents of a page to another page.
+The `Copy` function can be used to copy the contents of a page to another page.
 
 ## Usage
 ```python
