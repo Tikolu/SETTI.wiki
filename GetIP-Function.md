@@ -1,4 +1,4 @@
-The `GetIP` command can be used to see what IP Address last edited a page.
+The `GetIP` function can be used to see what IP Address last edited a page.
 
 ## Usage
 ```python
