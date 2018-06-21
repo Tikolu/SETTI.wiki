@@ -19,7 +19,7 @@ To edit the contents of a page. [Learn more](Save-Function)
 To copy the contents of one page to another. [Learn more](Copy-Function)
 
 # Page Manipulation Functions
-Functions for more advanced bots which provide more control over a pages content.
+Functions for more advanced bots which provide more control over a page's content.
 
 ## ReadLine Function
 To get only a specific line of a page. [Learn more](ReadLine-Function)
