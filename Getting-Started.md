@@ -28,8 +28,8 @@ Open Command Prompt by Pressing `Windows + R` on your keyboard, typing in `cmd` 
 In Command Prompt, enter `pip install beautifulsoup4` and press enter. It should download and install. Report any problems in the [issues](https://github.com/Tikolu/SETTI/issues) section.
 
 ## Downloading SETTI
-Download the SETTI [Zip File](https://github.com/Tikolu/SETTI/archive/master.zip) and extract it. You will find the `setti.py` file inside. **Copy** that file to the same folder where your bot is located.
+Download the SETTI ZIP file from [here](https://github.com/Tikolu/SETTI/archive/master.zip) and extract it. You will find the `setti.py` file inside. **Copy** that file to the same folder where your bot is located.
 
 
 SETTI should now be installed!
-Now, you can choose to learn more about its [commands](Commands-Index) or check out the [example projects](Example-Projects).
+Now, you can choose to learn more about its [functions](Functions-Index) or check out the [example projects](Example-Projects).
