@@ -31,7 +31,7 @@ To add text to the end of a page. [Learn more](Append-Function)
 To export the contents of a page into a file. [Learn more](Export-Function)
 
 # Advanced Functions
-Functions which access information on a site other than the content like the IP, editID, timestamp or dict object.
+Functions which access information of a page other than the content like the IP, editID, timestamp or dict object.
 
 ## GetRawDict Function
 Returns a raw dict object of the specified page which includes details of the last edit. [Learn more](GetRawDict-Function)
