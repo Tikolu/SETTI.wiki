@@ -3,13 +3,16 @@
 [Getting Started](Getting-Started)
 
 [Functions](Functions-Index)
-* [Read](Read-Function)
-* [Save](Save-Function)
-* [GetIP](GetIP-Function)
-* [Copy](Copy-Function)
-* [ReadLine](ReadLine-Function)
-* [Append](Append-Function)
-* [Export](Export-Function)
+* Simple Functions
+** [Read](Read-Function)
+** [Save](Save-Function)
+** [Copy](Copy-Function)
+* Page Manipulation Functions
+** [ReadLine](ReadLine-Function)
+** [Append](Append-Function)
+** [Export](Export-Function)
+* Advanced Functions
+** [GetIP](GetIP-Function)
 
 
 [Sample Bots](Example-Projects)
