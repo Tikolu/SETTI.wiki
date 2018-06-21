@@ -1,4 +1,4 @@
-The `Read` command can be used to get the contents of a page.
+The `Read` function can be used to get the contents of a page.
 
 ## Usage
 ```python
