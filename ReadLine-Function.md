@@ -1,4 +1,4 @@
-The `ReadLine` command can be used to get one line of a page.
+The `ReadLine` function can be used to get one line of a page.
 
 ## Usage
 ```python
