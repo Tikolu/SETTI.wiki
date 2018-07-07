@@ -1,4 +1,4 @@
-`Append` - Get the text on a page.
+`Append` - Append text to a page.
 
 ---
 ## Usage:
