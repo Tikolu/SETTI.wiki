@@ -13,5 +13,6 @@ Append(page, text, printOutput=True, sep="\n")
 
 ### Code Example:
 ```python
-Append("chatroom", "Somebody: Hello")
+x = input("> ")
+Append("chatroom", "{}: {}\n".format("Username", x))
 ```
