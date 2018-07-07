@@ -5,7 +5,7 @@
 ```python
 Append(page, text, printOutput=True, sep="\n")
 ```
-**Arguments**:
+### Arguments:
 * `page` - The page to download. (Required Argument)
 * `text` - Text to append. (Required Argument)
 * `printOutput` - If `True`, "Appended [text] to [page]" will be printed.
