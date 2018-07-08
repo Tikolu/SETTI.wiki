@@ -15,6 +15,8 @@ _This function doesn't return a value._
 
 #### Code Example:
 ```python
+# Append a message to /chatroom
+
 x = input("> ")
 Append("chatroom", "{}: {}\n".format("Username", x))
 ```
