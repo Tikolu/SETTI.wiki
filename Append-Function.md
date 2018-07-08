@@ -11,6 +11,8 @@ Append(page="", text="", printOutput=True, sep="\n")
 * `printOutput` - If `True`, "Appended [text] to [page]" will be printed.
 * `sep` - This is separates the current text on the page, and the text you are appending.
 
+_This function doesn't return a value._
+
 #### Code Example:
 ```python
 x = input("> ")
