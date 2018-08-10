@@ -10,7 +10,7 @@ If you have never used Python, I suggest you try out [this course](https://www.c
 However, if you're to lazy to learn a new programming language, you can try out some of the example programs included with SETTI.
 
 # Installation
-To work, SETTI requires two things:
+To work, SETTI requires three things:
 * Python, the programming language it is made in.
 * Requests, a library for Python that enables SETTI to connect to the internet.
 * BeautifulSoup, a library for Python that enables SETTI to easily parse the HTML it receives.
