@@ -39,4 +39,4 @@ setti.Save(input(promptA), input(promptB), False)
 print(promptC)
 ```
 
-Asks the user for the page and contents but tells Netta-B not to output the `text`, as the program has a custom message.
+Asks the user for the page and contents but tells SETTI not to output the `text`, as the program has a custom message.
