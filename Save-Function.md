@@ -7,11 +7,11 @@ setti.Save(page, content, showOutput)
 
 `page` - the page you want to edit, if not specified, will target the main page
 
-`text` - what you want the new content of the page to be
+`content` - what you want the new content of the page to be
 
-`showOutput` - not required, True by default. if True, will print out `text` to the console
+`showOutput` - not required, True by default. if True, will print out `content` to the console
 
-The `Save` command will save the text `text` to the page `page` and print out `text` to the console if `showOutput` is True.
+The `Save` command will save the text `content` to the page `page` and print out `content` to the console if `showOutput` is True.
 ## Examples
 ```python
 setti.Save("wasp", "According to all known laws of aviation...")
